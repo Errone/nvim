@@ -45,7 +45,15 @@ Plug 'morhetz/gruvbox'
 Plug 'preservim/nerdcommenter'
 Plug 'dhruvasagar/vim-zoom'
 Plug 'challenger-deep-theme/vim', { 'as': 'challenger-deep' }
+
+Plug 'NeogitOrg/neogit'
+Plug 'nvim-lua/plenary.nvim'
+Plug 'sindrets/diffview.nvim'
+Plug 'nvim-telescope/telescope.nvim'
+Plug 'nvim-tree/nvim-web-devicons'
+
 " Plug 'jackguo380/vim-lsp-cxx-highlight'
+" Plug 'github/copilot.vim'
 call plug#end()
 
 
@@ -61,6 +69,7 @@ source $INITHOME/config/common/themes.vim
 source $INITHOME/config/plug/coc.vim
 " source $INITHOME/config/plug/which-key.vim
 luafile $INITHOME/config/plug/which-key.lua
+luafile $INITHOME/config/plug/neogit.lua
 source $INITHOME/config/plug/smoothie.vim
 source $INITHOME/config/plug/start-screen.vim
 source $INITHOME/config/plug/floaterm.vim

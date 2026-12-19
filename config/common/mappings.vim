@@ -57,4 +57,5 @@ nnoremap ZZ <NOP>
 "   would popup immediately without delay.
 " Which-key may need at least one raw mapping defined other where?
 nnoremap <leader>. :<C-U>e $MYVIMRC<CR>
-nnoremap <silent> <leader>ah :Ag <C-r><C-w><CR>
+nnoremap <leader>gg <cmd>Neogit<cr>
+nnoremap <silent> <leader>ah :Ag <C-R><C-W><CR>

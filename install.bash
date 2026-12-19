@@ -46,7 +46,7 @@ else
   wget -c -O /tmp/${nvim_image} ${nvim_image_path}/${nvim_image} || { echo Neovim install failed!!!;  exit 1; }
   mkdir -p ${HOME}/.local
   tar xzf /tmp/${nvim_image} -C ${HOME}/.local/
-  sudo ln -s ${HOME}/.local/nvim-linux-x86_64/bin/nvim /usr/bin/nvim \
+  sudo ln -s ${HOME}/.local/nvim-linux64/bin/nvim /usr/bin/nvim \
     && echo Neovim installed done!!!
 fi
 
